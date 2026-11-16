@@ -8,35 +8,7 @@ Hello ~陌生人，这里是喜欢开源的 miaoer，我喜欢 Archlinux 和我�
 
 - [🚀 Blogs](https://www.miaoer.net) | [❤️ Sponsor](https://www.miaoer.net/sponsor)
 
-![Android - HyperOS](https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg)
-
-![IOS - IPad OS](https://ziadoua.github.io/m3-Markdown-Badges/badges/iOS/ios1.svg)
-
-![Arch Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Arch/arch2.svg)
-
-![Windows 11](https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows11/windows113.svg)
-
-![Docker](https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker1.svg)
-
-![Chrome](https://ziadoua.github.io/m3-Markdown-Badges/badges/Chrome/chrome2.svg)
-
-![Rust](https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust1.svg)
-
-![TypeScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript1.svg)
-
-![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python1.svg)
-
-![Vue](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vue/vue1.svg)
-
-![Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux3.svg)
-
-![Debian](https://ziadoua.github.io/m3-Markdown-Badges/badges/Debian/debian2.svg)
-
-![VSCode](https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode2.svg)
-
-![Vercel](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vercel/vercel3.svg)
-
-![Netlify](https://ziadoua.github.io/m3-Markdown-Badges/badges/Netlify/netlify1.svg)
+![Android - HyperOS](https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg) ![IOS - IPad OS](https://ziadoua.github.io/m3-Markdown-Badges/badges/iOS/ios1.svg) ![Arch Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Arch/arch2.svg) ![Windows 11](https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows11/windows113.svg) ![Docker](https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker1.svg) ![Chrome](https://ziadoua.github.io/m3-Markdown-Badges/badges/Chrome/chrome2.svg) ![Rust](https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust1.svg) ![TypeScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript1.svg) ![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python1.svg) ![Vue](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vue/vue1.svg) ![Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux3.svg) ![Debian](https://ziadoua.github.io/m3-Markdown-Badges/badges/Debian/debian2.svg) ![VSCode](https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode2.svg) ![Vercel](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vercel/vercel3.svg) ![Netlify](https://ziadoua.github.io/m3-Markdown-Badges/badges/Netlify/netlify1.svg)
 
 ![wakatime](https://wakatime.com/badge/user/afc1e771-2095-4b3f-9376-eff37f829513.svg)
 
