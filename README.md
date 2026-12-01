@@ -55,7 +55,6 @@ Hello ~陌生人，这里是喜欢开源的 miaoer，我喜欢 Archlinux 和我�
 
 - ~~[nginx-for-windows-catwrt-repo](https://github.com/miaoermua/nginx-for-windows-catwrt-repo) · 在 Windows 运行的 CatWrt 软件源（已使用 Caddy 替代）~~
 - ~~[CatWrt-update](https://github.com/miaoermua/catwrt-update) · CatWrt 更新检测支持（已合并到 Cattools）~~
-- ~~[catnd](https://github.com/miaoermua/catnd) · CatWrt 网络诊断脚本（已合并到 Cattools）~~
 - ~~[fnapp-peerbanhelper](https://github.com/miaoermua/fnapp-peerbanhelper)、[fnapp-openspeedtest](https://github.com/miaoermua/fnapp-openspeedtest)、[fnapp-homebox](https://github.com/miaoermua/fnapp-homebox)、[fnpack-bin](https://github.com/miaoermua/fnpack-bin) · 飞牛 NAS 相关项目（已归档）~~
 
 ## 参与
