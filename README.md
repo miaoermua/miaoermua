@@ -6,7 +6,9 @@ Hello ~陌生人，这里是喜欢开源的 miaoer，我喜欢 Archlinux 和我�
 
 - [🚀 Blogs](https://www.miaoer.net) | [❤️ Sponsor](https://www.miaoer.net/sponsor)
 
-![Android - HyperOS](https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg) ![IOS - IPad OS](https://ziadoua.github.io/m3-Markdown-Badges/badges/iOS/ios1.svg) ![Arch Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Arch/arch2.svg) ![Windows 11](https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows11/windows113.svg) ![Docker](https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker1.svg) ![Chrome](https://ziadoua.github.io/m3-Markdown-Badges/badges/Chrome/chrome2.svg) ![Rust](https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust1.svg) ![TypeScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript1.svg) ![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python1.svg) ![Vue](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vue/vue1.svg) ![Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux3.svg) ![Debian](https://ziadoua.github.io/m3-Markdown-Badges/badges/Debian/debian2.svg) ![VSCode](https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode2.svg) ![Vercel](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vercel/vercel3.svg) ![Netlify](https://ziadoua.github.io/m3-Markdown-Badges/badges/Netlify/netlify1.svg)
+![Android - HyperOS](https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg) ![IOS - IPad OS](https://ziadoua.github.io/m3-Markdown-Badges/badges/iOS/ios1.svg) ![Arch Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Arch/arch2.svg) ![Windows 11](https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows11/windows113.svg) ![Linux](https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux3.svg) ![Debian](https://ziadoua.github.io/m3-Markdown-Badges/badges/Debian/debian2.svg)<br>
+![Rust](https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust1.svg) ![TypeScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript1.svg) ![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python1.svg) ![Vue](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vue/vue1.svg)<br>
+![Docker](https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker1.svg) ![Chrome](https://ziadoua.github.io/m3-Markdown-Badges/badges/Chrome/chrome2.svg) ![VSCode](https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode2.svg) ![Vercel](https://ziadoua.github.io/m3-Markdown-Badges/badges/Vercel/vercel3.svg) ![Netlify](https://ziadoua.github.io/m3-Markdown-Badges/badges/Netlify/netlify1.svg)
 
 ![wakatime](https://wakatime.com/badge/user/afc1e771-2095-4b3f-9376-eff37f829513.svg)
 
@@ -61,9 +63,9 @@ Hello ~陌生人，这里是喜欢开源的 miaoer，我喜欢 Archlinux 和我�
 
 ~~极少贡献，好玩就 PR~~
 
-- [coolsnowwolf/LEDE](https://github.com/coolsnowwolf/LEDE) · 贡献 Leigod-acc（雷神加速器）插件化更新
-- [coolsnowwolf/luci](https://github.com/coolsnowwolf/luci) · 描述更新
-- [coolsnowwolf/packages](https://github.com/coolsnowwolf/packages) · 贡献 tailscale、docker-compose、adh 更新
+- [coolsnowwolf/LEDE](https://github.com/coolsnowwolf/LEDE/pulls?q=is%3Apr+author%3Amiaoermua) · 贡献 Leigod-acc（雷神加速器）插件化更新
+- [coolsnowwolf/luci](https://github.com/coolsnowwolf/luci/pulls?q=is%3Apr+author%3Amiaoermua) · 描述更新
+- [coolsnowwolf/packages](https://github.com/coolsnowwolf/packages/pulls?q=is%3Apr+author%3Amiaoermua) · 贡献 tailscale、docker-compose、adh 更新
 - [grtsinry43/MemeDock](https://github.com/grtsinry43/MemeDock) · 贴纸集中管理、导入与分享的自托管应用。贡献 macOS 原生 SwiftUI 客户端（复用共享 Rust core）、Windows 备份与归档恢复流程、回收站永久删除、同步设置，以及侧栏布局优化
 - [mx-space/docs](https://github.com/mx-space/docs) · Documentation for Mix Space
 - [YunYouJun/hexo-theme-yun](https://github.com/YunYouJun/hexo-theme-yun) · A fast, light & lovely theme for Hexo
